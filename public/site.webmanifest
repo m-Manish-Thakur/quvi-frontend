@@ -1,0 +1,26 @@
+{
+  "name": "Quvi",
+  "short_name": "Quvi",
+  "description": "Quvi turns your policies, guides and FAQs into an AI support agent that answers from your own documents and cites every source.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f6f2e4",
+  "theme_color": "#f6f2e4",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "/siteicon.png",
+      "sizes": "446x446",
+      "type": "image/png"
+    }
+  ]
+}
